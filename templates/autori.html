@@ -1,0 +1,12 @@
+{% extends 'index.html' %}
+{% block content %}
+
+<h1>I miei autori preferiti</h1>
+
+{% if autore %}
+{% for aut in autore: %}
+<p>{{ aut.get_nome()}}, {{ aut.get_cognome()}}, {{ aut.get_paese()}}</p>
+{% endfor %}
+{% else %}
+{% endif %}
+{% endblock %}

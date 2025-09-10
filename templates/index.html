@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Libreria</h1>
+<div class="container">
+
+<form action="http://localhost:5000/autori" method="get">
+    <button type="submit" value="Lista autori" />Lista autori</button>
+</form>
+
+<form action="http://localhost:5000/libri" method="get">
+    <button type="submit" value="Lista libri" />Lista libri</button>
+</form>
+</div>
+{% endblock %}
